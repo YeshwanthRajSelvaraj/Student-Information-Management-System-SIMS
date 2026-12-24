@@ -29,3 +29,7 @@ flowchart LR
 ```
 
 The project demonstrates local form handling without authentication. Keep it on loopback and use synthetic records. Original ZIP archives remain for reference. The public directory includes the extracted forms with output escaping and a new environment-based configuration.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
